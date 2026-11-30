@@ -122,7 +122,18 @@ The in-browser model is an 8-bit quantised ONNX export. On 3 test texts its top-
 [SPLADE Visualizer](https://www.nathanleroy.dev/spladeviz/) shows, in the browser, how a SPLADE
 vector is built for a single query. SPLADE lens focuses on the query–document score: it decomposes it term by term and separates matches on words written in both texts from matches created by expansion.
 
-## Credits
+## Author and License
 
-The default model `naver/splade-cocondenser-ensembledistil` is
-distributed by its authors under **CC BY-NC-SA 4.0** (non-commercial).
+Leonardo Santoro, Sapienza University of Rome.
+
+The code was developed with Claude and reviewed by the author. The idea and design of the tool and
+the analysis of the results are the author's own.
+
+This work builds on [SPLADE](https://arxiv.org/abs/2107.05720) (Formal et al., SIGIR 2021). The default
+model is [`naver/splade-cocondenser-ensembledistil`](https://huggingface.co/naver/splade-cocondenser-ensembledistil).
+
+The code in this repository is released under the MIT License. See [LICENSE](LICENSE) for the full text.
+The license covers the code only. The default model is not distributed with this repository: it is
+downloaded from the Hugging Face hub and is distributed by its authors under **CC BY-NC-SA 4.0**
+(non-commercial). The ONNX conversion made by `convert_onnx.py` and used by the in-browser version
+is derived from it and is distributed under the same license.
