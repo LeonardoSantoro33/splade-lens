@@ -91,11 +91,6 @@ are truncated to 256 tokens (`SPLADE_MAX_LENGTH`).
 | `tests/` | tests on a tiny randomly initialised BERT built offline. They check the weights and source positions against an independent brute-force computation, and that the score decomposition is exact (arithmetic and provenance, not the quality of the real model) |
 | `verify_reference.py` | compares splade_lens with an independent implementation of SPLADE (the model-card formula) on the example texts and writes results/verification.json |
 
-## Related work
-
-[SPLADE Visualizer](https://www.nathanleroy.dev/spladeviz/) shows, in the browser, how a SPLADE
-vector is built for a single query. SPLADE lens focuses on the query–document score: it decomposes it term by term and separates matches on words written in both texts from matches created by expansion.
-
 ## Verification
 
 `verify_reference.py` compares SPLADE lens with an independent implementation of the SPLADE formula
@@ -120,12 +115,14 @@ The in-browser model is an 8-bit quantised ONNX export. On 3 test texts its top-
   several terms.
 - The default model is trained on English (MS MARCO).
 - Provenance is exact for the pooling step, not a causal explanation of the network.
-- Texts longer than the maximum length are truncated; the interface reports it.
+- Texts longer than the maximum length are truncated. The interface reports it.
 
-## Credits and licences
+## Related work
 
-Code: MIT (see `LICENSE`). The default model `naver/splade-cocondenser-ensembledistil` is
-distributed by its authors under **CC BY-NC-SA 4.0** (non-commercial). It is described in:
+[SPLADE Visualizer](https://www.nathanleroy.dev/spladeviz/) shows, in the browser, how a SPLADE
+vector is built for a single query. SPLADE lens focuses on the query–document score: it decomposes it term by term and separates matches on words written in both texts from matches created by expansion.
 
-T. Formal, C. Lassance, B. Piwowarski, S. Clinchant. *From Distillation to Hard Negative Sampling:
-Making Sparse Neural IR Models More Effective.* SIGIR 2022 (arXiv:2205.04733).
+## Credits
+
+The default model `naver/splade-cocondenser-ensembledistil` is
+distributed by its authors under **CC BY-NC-SA 4.0** (non-commercial).
