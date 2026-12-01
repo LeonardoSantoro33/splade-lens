@@ -126,7 +126,7 @@ vector is built for a single query. SPLADE lens focuses on the query–document 
 
 Leonardo Santoro, Sapienza University of Rome.
 
-The code was developed with Claude and reviewed by the author. The idea and design of the tool and
+The code was developed with the help of Claude and reviewed by the author. The idea and design of the tool and
 the analysis of the results are the author's own.
 
 This work builds on [SPLADE](https://arxiv.org/abs/2107.05720) (Formal et al., SIGIR 2021). The default
